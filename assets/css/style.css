@@ -819,13 +819,13 @@ body {
 
 .back-top-btn {
   position: fixed;
-  bottom: 10px;
-  right: 20px;
+  bottom: 5px;
+  right: 35px;
   background-color: var(--eerie-black);
   color: var(--white);
-  font-size: 20px;
-  padding: 10px;
-  z-index: 3;
+  font-size: 10px;
+  padding: 6px;
+  z-index: 999;
   opacity: 0;
   visibility: hidden;
   transition: var(--transition);
@@ -1311,4 +1311,34 @@ body {
 
   .footer-top { padding-block: 60px; }
 
+}
+
+
+/* WhatsApp floating button */
+.wa-float {
+  position: fixed;
+  bottom: 40px;
+  right: 15px;
+  z-index: 1000;
+
+  width: 56px;
+  height: 56px;
+
+  border-radius: 50%;
+  background-color: #25D366;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wa-float img {
+  width: 32px;
+  height: 32px;
+  display: block;
 }
